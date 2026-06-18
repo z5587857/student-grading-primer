@@ -43,7 +43,6 @@ def create_student():
     student = db.insert_student(name, course, mark)
     return jsonify(student), 200
 
-
 @app.route("/students/<int:student_id>", methods=["PUT"])
 def update_student(student_id):
     """
